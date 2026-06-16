@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "ci-core",
+    "ci-cache",
+    "ci-affected",
+    "ci-dsl",
+    "ci-cli"
+]
