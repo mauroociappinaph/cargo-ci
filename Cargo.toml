@@ -4,5 +4,6 @@ members = [
     "ci-cache",
     "ci-affected",
     "ci-dsl",
-    "ci-cli"
+    "ci-cli",
+    "ci-agent"
 ]
